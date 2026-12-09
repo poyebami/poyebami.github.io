@@ -21,7 +21,15 @@ kubectl delete pod myapp-pod
 $# create or updates cluster resources from YAML or JSON files
 kubectl apply -f redis-pod.yaml
 ```
+<h3>ReplicaSets Commands</h3>
+```console
+# creates replicaSet File
+kubectl create -f <name_of_file>.yml
+# output: replicationcontroller "myapp-rc" created
 
+# list replicationcontroller created
+kubectl get replicationcontroller
+```
 <h1>Additional Complex Command</h1>
 ```console
 kubectl run redis --dry-run -o yaml
