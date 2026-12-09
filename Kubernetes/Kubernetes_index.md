@@ -6,3 +6,4 @@
     * [2026-11-20 etcd for beginner](Kubernetes_basic_note/2026-11-20_etcd_for_beginners.md)
     * [2026-11-20 Pods](Kubernetes_basic_note/2026-11-20_pods.md)
     * [2026-11-20 Kubernetes Commands](Kubernetes_basic_note/2026-11-20_kubernetes_commands.md)
+    * [2026-12-08 ReplicaSets](Kubernetes_basic_note/2026-12-08_replicaSets.md)
