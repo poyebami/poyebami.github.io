@@ -75,3 +75,34 @@ spec:
 
     replicas: 3
 ```
+<h3>ReplicaSet</h3>
+It is very similar to the Replication Controller. However the `apiVersion` is different. The `Kind` is also different. While the `template` are the same with one big differences.
+
+```console
+apiVersion : apps/v1
+kind: ReplicaSet
+metadata:
+    name: myapp-replicaset
+    labels: 
+        app: myapp
+        type: front-end
+
+spec:
+    template: 
+        metadata:
+            name: myapp-pod
+            labels: 
+                app: myapp
+                type: front-end
+        
+        spec: 
+            containers: 
+            -name: nginx-container
+            image: nginx
+
+    replicas: 3
+    selector: 
+        matchLabels:
+            type: front-end
+```
+The differences in `spec` is that ReplicaSet requires a selector definition. The `selector` section helps that ReplicaSet identify what pods fall under it. The reason why we need a selector is because the ReplicaSet also manages pods that were not created as part of the ReplicaSet creation. So pods that were created before the ReplicaSet was created and also match the labels specified in the selector will be managed by the ReplicaSet. 

@@ -23,12 +23,21 @@ kubectl apply -f redis-pod.yaml
 ```
 <h3>ReplicaSets Commands</h3>
 ```console
-# creates replicaSet File
+$# creates replicationcontroller File
 kubectl create -f <name_of_file>.yml
-# output: replicationcontroller "myapp-rc" created
+kubectl create -f rc-definition.yml
+$# output: replicationcontroller "myapp-rc" created
 
-# list replicationcontroller created
+$# list replicationcontroller created
 kubectl get replicationcontroller
+
+$# create replicaset file
+kubectl create -f <name_of_file>.yml
+kubectl create -f replicaset-definition.yml
+$# output: replicaset "myapp-replicaset" created
+
+$# list replicaSets
+kubectl get replicaset
 ```
 <h1>Additional Complex Command</h1>
 ```console
