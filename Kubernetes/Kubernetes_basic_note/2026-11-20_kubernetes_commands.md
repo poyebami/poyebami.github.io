@@ -38,6 +38,17 @@ $# output: replicaset "myapp-replicaset" created
 
 $# list replicaSets
 kubectl get replicaset
+
+$# delete replicaSet
+kubectl delete replicaset <name_of_file>.
+kubectl delete replicaset myapp-replicaset
+
+$# replace or update replicaSet
+kubectl replace -f replicaset-definition.yml
+
+$# scale replicaset from command line wiithout modify the file
+kubectl sclae -replicas=6 -f replicaset-definition.yml
+$# you can also scale the replicaset by modifying the file
 ```
 <h1>Additional Complex Command</h1>
 ```console

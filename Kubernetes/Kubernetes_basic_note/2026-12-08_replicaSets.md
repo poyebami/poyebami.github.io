@@ -106,3 +106,20 @@ spec:
             type: front-end
 ```
 The differences in `spec` is that ReplicaSet requires a selector definition. The `selector` section helps that ReplicaSet identify what pods fall under it. The reason why we need a selector is because the ReplicaSet also manages pods that were not created as part of the ReplicaSet creation. So pods that were created before the ReplicaSet was created and also match the labels specified in the selector will be managed by the ReplicaSet. 
+
+<h3>Labels and Selectors</h3>
+The replicaSets and the replication controllers can be used to monitors pods that have been created. If the pods does not exist, you can also use the replicaSet to create them. However, if there are hundreds of pods for different application, we use `labels` to help locate the pods. 
+
+To scale our replicas, just update the numbers on the replicas selection. After updating the numbers. Running the command below to update it.
+ ```console
+ kubectl create -f replicaset-defintion.yml
+ ```
+and way to update scale the file is to running the file below
+ ```console
+ kubectl scale --replica=6 -f replicaset-definition.yml
+ ```
+ ```console
+ $#                           TYPE         NAME
+ kubectl scale --replica=6 replicaset myapp-replicaset
+ ```
+ 
