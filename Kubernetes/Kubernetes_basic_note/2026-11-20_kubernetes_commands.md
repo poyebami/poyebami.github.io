@@ -46,8 +46,9 @@ kubectl delete replicaset myapp-replicaset
 $# replace or update replicaSet
 kubectl replace -f replicaset-definition.yml
 
-$# scale replicaset from command line wiithout modify the file
-kubectl sclae -replicas=6 -f replicaset-definition.yml
+$# scale replicaset from command line without modify the file
+kubectl scale replicaset <name_of_file> --replicas=<number>
+kubectl scale replicaset new-replica-set --replicas=5
 $# you can also scale the replicaset by modifying the file
 ```
 <h1>Additional Complex Command</h1>
