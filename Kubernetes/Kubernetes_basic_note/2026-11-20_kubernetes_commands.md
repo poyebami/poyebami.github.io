@@ -1,5 +1,10 @@
 <h1>Kubernetes Commands</h1>
-
+```console
+$# test a command or preview its output without making any changes
+--dry-run=client 
+$# delete all pods without making changes
+kubectl delete pods --all --dry-run=client
+```
 <h3>Pods commands</h3>
 ```console
 $ # create pods
@@ -17,6 +22,8 @@ kubectl describe pods myapp-pod
 
 $# delete pod
 kubectl delete pod myapp-pod
+$# delete all pods
+kubectl delete pods --all
 
 $# create or updates cluster resources from YAML or JSON files
 kubectl apply -f redis-pod.yaml
@@ -50,6 +57,10 @@ $# scale replicaset from command line without modify the file
 kubectl scale replicaset <name_of_file> --replicas=<number>
 kubectl scale replicaset new-replica-set --replicas=5
 $# you can also scale the replicaset by modifying the file
+
+$# edit the replicaset file
+kubectl edit replicaset <name_of_file>
+kubectl edit replicaset new-replica-set
 ```
 <h1>Additional Complex Command</h1>
 ```console
