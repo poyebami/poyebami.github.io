@@ -2,8 +2,12 @@
 ```console
 $# test a command or preview its output without making any changes
 --dry-run=client 
+
 $# delete all pods without making changes
 kubectl delete pods --all --dry-run=client
+
+$# see all created objects
+kubectl get all
 ```
 <h3>Pods commands</h3>
 ```console
@@ -61,6 +65,14 @@ $# you can also scale the replicaset by modifying the file
 $# edit the replicaset file
 kubectl edit replicaset <name_of_file>
 kubectl edit replicaset new-replica-set
+```
+<h3>Deployment Command</h3>
+```console
+$# create deployment file
+kubectl create -f deployment-definition.yml
+
+$# list deployment
+kubectl get deployments
 ```
 <h1>Additional Complex Command</h1>
 ```console
