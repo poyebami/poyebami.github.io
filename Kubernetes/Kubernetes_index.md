@@ -8,4 +8,5 @@
     * [2026-11-20 Kubernetes Commands](Kubernetes_basic_note/2026-11-20_kubernetes_commands.md)
     * [2026-12-08 ReplicaSets](Kubernetes_basic_note/2026-12-08_replicaSets.md)
     * [2026-12-13 Deployment](Kubernetes_basic_note/2026-12-13_deployment.md)
-    * [2026-12-16 Service](Kubernetes_basic_note/2026-12-16_services.md)
+    * [2026-12-16 Services](Kubernetes_basic_note/2026-12-16_services.md)
+    * [2026-12-16-Service: NodePort](Kubernetes_basic_note/2026-12-16_services_nodeport.md)
