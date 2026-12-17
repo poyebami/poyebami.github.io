@@ -8,6 +8,12 @@ kubectl delete pods --all --dry-run=client
 
 $# see all created objects
 kubectl get all
+
+$# provides info on schema, field descriptions, data type, etc
+$# provides info on pods
+kubectl explain pods
+$# provides info on deployments
+kubectl explain deployments
 ```
 <h3>Pods commands</h3>
 ```console
@@ -93,4 +99,12 @@ Using bare `--dry-run` was deprecated and later removed.
 $ # generates the pods as a YAML and sends the output into a file
 kubectl run redis --image=redis --dry-run=client -o yaml > redis-pod.yaml
 $ # after cat the file to check the information and then use kubectl to create the file. 
+```
+
+```console
+$# info on create deployments
+kubectl create deploy --help
+
+$# create a deployment with name: httpd-frontend; replicas: 3; and image httpd:2.4-alpine
+kubectl create deployment httpd-frontend --image=httpd:2.4-alpine --replicas=3
 ```
