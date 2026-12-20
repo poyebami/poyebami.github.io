@@ -16,7 +16,7 @@ Similar to how we created the replicaset, deployments, and pod, we must create a
     port: 
      - targetPort: 80
        port: 80
-       nodePort: 300008
+       nodePort: 30008
  ```
 The only difference is the `spec` section on the file. In the spec section, we have type and port. 
 

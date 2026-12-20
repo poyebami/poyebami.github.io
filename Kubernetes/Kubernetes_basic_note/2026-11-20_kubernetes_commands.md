@@ -87,6 +87,9 @@ kubectl create -f service-definition.yml
 
 $# list service
 kubectl get services
+
+$# get more information on service
+kubectl describe service
 ```
 <h1>Additional Complex Command</h1>
 ```console
