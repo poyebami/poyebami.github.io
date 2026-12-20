@@ -11,3 +11,4 @@
     * [2026-12-16 Services](Kubernetes_basic_note/2026-12-16_services.md)
     * [2026-12-16 Service: NodePort](Kubernetes_basic_note/2026-12-16_services_nodeport.md)
     * [2026-12-19 Service: ClusterIP](Kubernetes_basic_note/2026-12-19_services_clusterIP.md)
+    * [2026-12-19 Service: Loadbalancer](Kubernetes_basic_note/2026-12-19_services_Loadbalancer.md)
