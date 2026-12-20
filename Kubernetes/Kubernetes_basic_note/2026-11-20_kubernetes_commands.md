@@ -80,6 +80,14 @@ kubectl create -f deployment-definition.yml
 $# list deployment
 kubectl get deployments
 ```
+<h3>Service</h3>
+```console
+$# create service
+kubectl create -f service-definition.yml
+
+$# list service
+kubectl get services
+```
 <h1>Additional Complex Command</h1>
 ```console
 kubectl run redis --dry-run -o yaml

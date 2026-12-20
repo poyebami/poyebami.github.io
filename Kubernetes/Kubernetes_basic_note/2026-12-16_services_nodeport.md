@@ -69,3 +69,10 @@ Pod File
  ```
 To connect to a Pod, pull the `labels` section from the file used to create the pod and place it under the `Selector` section of the Service file.
 
+<h3>Service Mapped to Multiple Pods</h3>
+The Pods must have the same labels. The same label is used as a selector during the creation of the Service. 
+
+<h3>When Pods are in different Nodes</h3>
+The Services automatically connects to pods across different nodes using label selectors, and cluster wide networking. Pretty much just having matching labels on the Pods, create the service with a selector, and verify cross-node connectivity.
+
+When Pods are removed or added, the Services will autmomatically update. 
