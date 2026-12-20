@@ -14,6 +14,13 @@ $# provides info on pods
 kubectl explain pods
 $# provides info on deployments
 kubectl explain deployments
+
+$# gives more information on objects
+kubectl describe
+$# info on deployment
+kubectl describe deployment
+$# gets info on a specific deployment file
+kubectl describe deployment <name_of_file>
 ```
 <h3>Pods commands</h3>
 ```console
