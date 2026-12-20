@@ -1,4 +1,4 @@
-<h1>Service Cluster IP</h1>
+<h1>Service: Cluster IP</h1>
 If you have Pods in the front-end server, Pods in the back-end server, and also set of Pods in the key value store like Redis, each of these Pods need to communicate to each other. 
 
 <h3>What is ClusterIP? </h3>
