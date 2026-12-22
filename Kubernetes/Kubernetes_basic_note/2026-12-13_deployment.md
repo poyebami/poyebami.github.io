@@ -28,7 +28,7 @@ spec:
     
     replicas: 3
     selector:
-        matchLabel:
+        matchLabels:
             type: front-end
  ```
 So far there hasn't been much of a difference between replicaset and deployment, except that deployment created a new Kubernetes object called Deployment. 
