@@ -44,6 +44,9 @@ kubectl delete pods --all
 
 $# create or updates cluster resources from YAML or JSON files
 kubectl apply -f redis-pod.yaml
+
+$# scale objects
+kubectl scale
 ```
 <h3>ReplicaSets Commands</h3>
 ```console
@@ -71,7 +74,7 @@ $# replace or update replicaSet
 kubectl replace -f replicaset-definition.yml
 
 $# scale replicaset from command line without modify the file
-kubectl scale replicaset <name_of_file> --replicas=<number>
+kubectl scale replicaset <name_of_replia> --replicas=<number>
 kubectl scale replicaset new-replica-set --replicas=5
 $# you can also scale the replicaset by modifying the file
 
