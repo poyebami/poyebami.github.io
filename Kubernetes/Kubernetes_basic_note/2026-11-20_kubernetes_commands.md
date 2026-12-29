@@ -27,6 +27,10 @@ kubectl describe deployment <name_of_file>
 $ # create pods
 kubectl create -f <name_of_pod>.yaml
 
+$# create a pod in imperative command
+kubectl run <name_of_pod> --image=<name_of_image>
+kuvectl run my-pod --image=nginx
+
 $ # list pods
 kubectl get pods
 
@@ -101,6 +105,29 @@ kubectl get services
 $# get more information on service
 kubectl describe service
 ```
+<h3>Namespace</h3>
+$# list namespace
+kubectl get namespace
+
+$# Getting list of pod from a namespace
+kubectl get pods --namespace=kube-system
+$# you can also use -n for namespace
+kubeclt get pods -n kube-system
+
+$# create a pod in another namespace
+kubectl create -f pod-definition.yml --namespace=dev
+
+$# create a namespace with commandline
+kubectl create namespace dev
+
+$# create a namespace with definition file
+kubectl create -f namespace-dev.yml
+
+$# switch to another namespace permanently
+kubectl config set-context $(kubectl config current-context) --namespace=dev
+
+$# get pods in all namespaces
+kubectl get pods --all-namespaces
 <h1>Additional Complex Command</h1>
 ```console
 kubectl run redis --dry-run -o yaml
