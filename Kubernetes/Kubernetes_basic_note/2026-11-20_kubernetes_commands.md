@@ -106,6 +106,7 @@ $# get more information on service
 kubectl describe service
 ```
 <h3>Namespace</h3>
+```console
 $# list namespace
 kubectl get namespace
 
@@ -128,6 +129,7 @@ kubectl config set-context $(kubectl config current-context) --namespace=dev
 
 $# get pods in all namespaces
 kubectl get pods --all-namespaces
+```
 <h1>Additional Complex Command</h1>
 ```console
 kubectl run redis --dry-run -o yaml
