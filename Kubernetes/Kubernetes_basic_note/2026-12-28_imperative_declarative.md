@@ -27,5 +27,15 @@ kubectl set image deployment nginx nginx=nginx:1.18
 $# creating an object
 kubectl create -f nginx.yaml
 
+$# editing an object
+kubectl replace -f nginx.yaml
 
+$# delete an object
+kubectl delete -f nginx.yaml
+```
+<h3>Declarative</h3>
+Would be to create a set of files that defines the expected state of the applications and services on a Kubernetes cluster.
+```console
+$# creating, updating, or deleting an object
+kubectl apply -f nginx.yaml
 ```
