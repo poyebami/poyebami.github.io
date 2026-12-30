@@ -21,6 +21,16 @@ $# info on deployment
 kubectl describe deployment
 $# gets info on a specific deployment file
 kubectl describe deployment <name_of_file>
+
+$# list all resources on kubernetes
+kubectl api-resources
+
+$# provides additional info on resources
+kubectl explain pods
+$# list the subfields 
+kubectl explain pods.spec
+$# lists all fields
+kubectl explain pods --recursive
 ```
 <h3>Pods commands</h3>
 ```console
