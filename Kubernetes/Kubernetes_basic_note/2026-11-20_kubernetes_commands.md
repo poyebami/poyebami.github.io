@@ -6,6 +6,10 @@ $# test a command or preview its output without making any changes
 $# delete all pods without making changes
 kubectl delete pods --all --dry-run=client
 
+$# prints it out in a yaml files using -o yaml
+$# create a pod called nginx-pod using a image nginx:alpine
+kubectl run -image=nginx:alpine nginx-pod --dry-run=client -o yaml
+
 $# see all created objects
 kubectl get all
 
@@ -61,6 +65,15 @@ kubectl apply -f redis-pod.yaml
 
 $# scale objects
 kubectl scale
+
+$# creating a pod with labels called tier=db
+kubectl run --image=redis:alpine redis --labels=tier=db
+
+$# create a pod named httpd with image http:alpine and a service type of ClusterIP with expose to 80
+$# --expose tells kubectl run to also create a Service forhte Pod it's creating
+kubectl run httpd --image=httpd:alpine --port:80 --expose
+$#result: pod/httpd created
+$#result: service/httpd created
 ```
 <h3>ReplicaSets Commands</h3>
 ```console
@@ -103,6 +116,11 @@ kubectl create -f deployment-definition.yml
 
 $# list deployment
 kubectl get deployments
+
+$# create a deployment names webapp with image called kodekloud/webapp-color
+kubectl create deployment webapp --image=kodekloud/webapp-color
+$# giving the deployment 3 replicas
+kubectl scale deploymment/webapp --replicas=3
 ```
 <h3>Service</h3>
 ```console
@@ -114,6 +132,9 @@ kubectl get services
 
 $# get more information on service
 kubectl describe service
+
+$# creating a service called redis-service connect to a redis pod and port 6379
+kubectl expose pod redis --name=redis-service --port=6379
 ```
 <h3>Namespace</h3>
 ```console
