@@ -14,3 +14,5 @@
     * [2026-12-19 Service: Loadbalancer](Kubernetes_basic_note/2026-12-19_services_Loadbalancer.md)
     * [2026-12-25 Namespaces](Kubernetes_basic_note/2026-12-25_namespaces.md)
     * [2026-12-28 Imperative vs Declarative](Kubernetes_basic_note/2026-12-28_imperative_declarative.md)
+    * [2026-12-31 Kubectl Apply Command](kubernetes_basic_note/2026-12-31_kubectl_apply_command.md)
+
