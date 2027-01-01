@@ -121,6 +121,9 @@ $# create a deployment names webapp with image called kodekloud/webapp-color
 kubectl create deployment webapp --image=kodekloud/webapp-color
 $# giving the deployment 3 replicas
 kubectl scale deploymment/webapp --replicas=3
+
+$# create a new deployment called redis deploy in dev-ns namespace with image called redis and with 2 replicas.
+kubectl create deploy redis-deploy --image redis -r 2 -n dev-ns
 ```
 <h3>Service</h3>
 ```console
