@@ -1,7 +1,7 @@
 <h1>Kubernetes Commands</h1>
 ```console
-$#create a definition file without having to manually type everything 
-$#create a pod definition file called nginx.yaml
+$#create a definition file  
+$#create a pod definition file from a file called nginx.yaml
 kubectl create -f nginx.yaml
 
 $# test a command or preview its output without making any changes
@@ -167,6 +167,11 @@ kubectl config set-context $(kubectl config current-context) --namespace=dev
 
 $# get pods in all namespaces
 kubectl get pods --all-namespaces
+```
+<h1>Scheduling</h1>
+```console
+$# list available nodes on the cluster
+kubectl get nodes
 ```
 <h1>Additional Complex Command</h1>
 ```console
