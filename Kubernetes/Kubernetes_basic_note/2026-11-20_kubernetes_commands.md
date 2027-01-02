@@ -1,5 +1,9 @@
 <h1>Kubernetes Commands</h1>
 ```console
+$#create a definition file without having to manually type everything 
+$#create a pod definition file called nginx.yaml
+kubectl create -f nginx.yaml
+
 $# test a command or preview its output without making any changes
 --dry-run=client 
 
