@@ -15,4 +15,7 @@
     * [2026-12-25 Namespaces](Kubernetes_basic_note/2026-12-25_namespaces.md)
     * [2026-12-28 Imperative vs Declarative](Kubernetes_basic_note/2026-12-28_imperative_declarative.md)
     * [2026-12-31 Kubectl Apply Command](Kubernetes_basic_note/2026-12-31_kubectl_apply_command.md)
+  
+  - ## Scheduling
     * [2026-01-01 Manual Scheduling](Kubernetes_basic_note/2027-01-01_manual_scheduling.md)
+
